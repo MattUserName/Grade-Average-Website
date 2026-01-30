@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>University Grade Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>University Grade Calculator</h1>
+
+    <div class="controls">
+      <button class="add" onclick="addModule()">➕ Add Module</button>
+      <label>
+        <input type="checkbox" id="dropWorst" onchange="updateAll()" />
+        Drop worst module
+      </label>
+    </div>
+
+    <div id="modules"></div>
+
+    <div class="overall">
+      Overall Grade: <span id="overallGrade">0.00%</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
