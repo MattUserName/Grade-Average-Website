@@ -1,6 +1,6 @@
 body {
   font-family: Arial, sans-serif;
-  background: #f5f6fa;
+  background: #121320;
   margin: 0;
   padding: 20px;
 }
@@ -19,11 +19,30 @@ h1 {
 }
 
 .module {
-  background: white;
-  padding: 15px;
+  position: relative;
+  padding: 20px;
+  border-radius: 10px;
   margin-bottom: 15px;
-  border-radius: 6px;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+
+  background:
+    linear-gradient(#131726, #131726) padding-box,
+    linear-gradient(90deg, #2ed3ff, #8a5cff) border-box;
+
+  border: 1px solid transparent;
+}
+
+/* gradient glow */
+.module::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 12px;
+
+  background: linear-gradient(90deg, #2ed3ff, #8a5cff);
+  filter: blur(18px);
+  opacity: 0.3;
+
+  z-index: -1;
 }
 
 .module-header {
@@ -46,6 +65,11 @@ h1 {
 input {
   padding: 6px;
   font-size: 14px;
+  background: #1f2536;
+  border: none;
+  border-radius: 2px;
+  outline: 1px solid #454b5e;
+  color: white;
 }
 
 button {
@@ -55,37 +79,43 @@ button {
 }
 
 .add {
-  background: #2ecc71;
+  background-image: linear-gradient(to bottom, #3b9d66, #06664a);
   color: white;
   border: none;
+  outline: 1px solid #50bb79;
   border-radius: 4px;
 }
 
 .secondary {
-  background: #3498db;
+  background-image: linear-gradient(to bottom, #316cbd, #0640a4);
+  outline: 1px solid #3f85d5;
   color: white;
   border: none;
   border-radius: 4px;
 }
 
 .danger {
-  background: #e74c3c;
+  background: #1a1921;
   color: white;
+  font-weight: normal;
+  outline: 1px solid #e74c3c;
   border: none;
   border-radius: 4px;
 }
 
 .module-grade {
   margin-top: 10px;
-  font-weight: bold;
+  color: #ebebee;
 }
 
 .overall {
-  background: #222;
+  background-image: linear-gradient(to bottom, #17222c, #0c141c);
   color: white;
   padding: 15px;
   border-radius: 6px;
   font-size: 18px;
+  outline: 1px solid #73af93;
+  box-shadow: 0px 0px 10px rgba(114, 176, 148, 0.7);
 }
 
 label {
@@ -96,4 +126,17 @@ label {
 
 .assingment input[type="number"] {
     text-align: center;
+}
+
+.title {
+  color: #d1d4ec;
+}
+
+.drop-worst {
+  padding-top: 5px;
+  color: #6e7589;
+}
+
+::placeholder {
+  color: #f2f2f4;
 }

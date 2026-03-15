@@ -85,15 +85,7 @@ function render() {
               value="${a.name || ""}"
               oninput="modules[${moduleIndex}].assignments[${aIndex}].name = this.value"
             />
-            <input 
-              type="number" 
-              placeholder="Grade %"
-              title="Grade received for this assingment"
-              min="0"
-              max="100"
-              value="${a.grade}"
-              oninput="modules[${moduleIndex}].assignments[${aIndex}].grade = Number(this.value); updateAll();"
-            />
+
             <input
               type="number"
               placeholder="Weight %"
@@ -102,6 +94,15 @@ function render() {
               max="100"
               value="${a.weight}"
               oninput="modules[${moduleIndex}].assignments[${aIndex}].weight = Number(this.value); updateAll();"
+            />
+            <input 
+              type="number" 
+              placeholder="Grade %"
+              title="Grade received for this assingment"
+              min="0"
+              max="100"
+              value="${a.grade}"
+              oninput="modules[${moduleIndex}].assignments[${aIndex}].grade = Number(this.value); updateAll();"
             />
             <button class="danger"
               onclick="removeAssignment(${moduleIndex}, ${aIndex})">✖</button>
